@@ -163,9 +163,10 @@ def run_system_maintenance(dry_run: bool = False, notify: bool = True, force: bo
     stderr_output = ""
 
     try:
-        # Extend PATH to ensure Homebrew toolchain binaries are visible
+        # Extend PATH to ensure Homebrew and pnpm toolchain binaries are visible
         custom_env = os.environ.copy()
-        custom_env["PATH"] = f"/opt/homebrew/bin:/usr/local/bin:{custom_env.get('PATH', '')}"
+        pnpm_bin = os.path.expanduser("~/Library/pnpm/bin")
+        custom_env["PATH"] = f"{pnpm_bin}:/opt/homebrew/bin:/usr/local/bin:{custom_env.get('PATH', '')}"
 
         process = subprocess.Popen(
             command,

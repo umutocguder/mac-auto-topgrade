@@ -9,7 +9,7 @@ PROJECT_DIR="/Users/umut/mycodespaces/mac-auto-topgrade"
 LOG_DIR="$HOME/Library/Logs/mac-auto-topgrade"
 mkdir -p "$LOG_DIR"
 
-export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
+export PATH="$HOME/Library/pnpm/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
 export PYTHONPATH="$PROJECT_DIR:${PYTHONPATH:-}"
 
 cd "$PROJECT_DIR"
