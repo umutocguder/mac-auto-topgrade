@@ -55,6 +55,24 @@ class TestUpdaterModule(unittest.TestCase):
         result = is_recent_successful_run(cooldown_seconds=10)
         self.assertIsInstance(result, bool)
 
+    @patch("src.updater.record_event")
+    @patch("src.updater.record_run_history")
+    @patch("src.updater.resolve_topgrade_binary", return_value="/opt/homebrew/bin/topgrade")
+    @patch("src.updater.subprocess.Popen")
+    def test_run_system_maintenance_pipes_yes_to_stdin(self, mock_popen, _mock_bin, _mock_hist, _mock_ev):
+        import io
+        from src.updater import run_system_maintenance
+
+        proc = MagicMock()
+        proc.stdout = io.StringIO("Dry run ok\n")
+        proc.returncode = 0
+        mock_popen.return_value = proc
+
+        code = run_system_maintenance(dry_run=True, notify=False, force=True)
+        self.assertEqual(code, 0)
+        proc.stdin.write.assert_called_once_with("y\n")
+        proc.stdin.close.assert_called_once()
+
 
 if __name__ == "__main__":
     unittest.main()

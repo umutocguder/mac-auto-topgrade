@@ -170,12 +170,21 @@ def run_system_maintenance(dry_run: bool = False, notify: bool = True, force: bo
 
         process = subprocess.Popen(
             command,
+            stdin=subprocess.PIPE,
             stdout=subprocess.PIPE,
             stderr=subprocess.STDOUT,
             text=True,
             bufsize=1,
             env=custom_env
         )
+        # Auto-confirm interactive breaking-change prompts introduced in Topgrade v18+
+        if process.stdin:
+            try:
+                process.stdin.write("y\n")
+                process.stdin.flush()
+                process.stdin.close()
+            except BrokenPipeError:
+                pass
         collected_lines: list[str] = []
         try:
             if process.stdout:
