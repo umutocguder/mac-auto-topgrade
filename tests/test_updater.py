@@ -58,20 +58,23 @@ class TestUpdaterModule(unittest.TestCase):
     @patch("src.updater.record_event")
     @patch("src.updater.record_run_history")
     @patch("src.updater.resolve_topgrade_binary", return_value="/opt/homebrew/bin/topgrade")
-    @patch("src.updater.subprocess.Popen")
-    def test_run_system_maintenance_pipes_yes_to_stdin(self, mock_popen, _mock_bin, _mock_hist, _mock_ev):
-        import io
+    def test_run_system_maintenance_pty_auto_confirms(self, _mock_bin, _mock_hist, _mock_ev):
         from src.updater import run_system_maintenance
 
-        proc = MagicMock()
-        proc.stdout = io.StringIO("Dry run ok\n")
-        proc.returncode = 0
-        mock_popen.return_value = proc
+        with patch("src.updater.subprocess.Popen") as mock_popen, \
+             patch("src.updater.pty.openpty", return_value=(10, 11)), \
+             patch("src.updater.os.close"), \
+             patch("src.updater.select.select", side_effect=[([10], [], []), ([10], [], [])]), \
+             patch("src.updater.os.read", side_effect=[b"Continue? (Y)es/(N)o", b""]), \
+             patch("src.updater.os.write") as mock_write:
+            proc = MagicMock()
+            proc.poll.return_value = 0
+            proc.wait.return_value = 0
+            mock_popen.return_value = proc
 
-        code = run_system_maintenance(dry_run=True, notify=False, force=True)
-        self.assertEqual(code, 0)
-        proc.stdin.write.assert_called_once_with("y\n")
-        proc.stdin.close.assert_called_once()
+            code = run_system_maintenance(dry_run=True, notify=False, force=True)
+            self.assertEqual(code, 0)
+            mock_write.assert_called_once_with(10, b"y\n")
 
 
 if __name__ == "__main__":

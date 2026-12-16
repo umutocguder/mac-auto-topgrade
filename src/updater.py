@@ -11,6 +11,8 @@ import argparse
 import json
 import logging
 import os
+import pty
+import select
 import shutil
 import subprocess
 import sys
@@ -168,40 +170,61 @@ def run_system_maintenance(dry_run: bool = False, notify: bool = True, force: bo
         pnpm_bin = os.path.expanduser("~/Library/pnpm/bin")
         custom_env["PATH"] = f"{pnpm_bin}:/opt/homebrew/bin:/usr/local/bin:{custom_env.get('PATH', '')}"
 
+        # Run inside a pseudo-TTY so Topgrade v18+ breaking-change prompts never fail with ENXIO
+        master_fd, slave_fd = pty.openpty()
         process = subprocess.Popen(
             command,
-            stdin=subprocess.PIPE,
-            stdout=subprocess.PIPE,
-            stderr=subprocess.STDOUT,
-            text=True,
-            bufsize=1,
+            stdin=slave_fd,
+            stdout=slave_fd,
+            stderr=slave_fd,
+            close_fds=True,
             env=custom_env
         )
-        # Auto-confirm interactive breaking-change prompts introduced in Topgrade v18+
-        if process.stdin:
-            try:
-                process.stdin.write("y\n")
-                process.stdin.flush()
-                process.stdin.close()
-            except BrokenPipeError:
-                pass
-        collected_lines: list[str] = []
-        try:
-            if process.stdout:
-                for line in iter(process.stdout.readline, ""):
-                    sys.stdout.write(line)
-                    sys.stdout.flush()
-                    collected_lines.append(line)
-                process.stdout.close()
-            process.wait(timeout=5400)  # 90 minutes upper bound
-            exit_code = process.returncode
-        except subprocess.TimeoutExpired:
-            process.kill()
-            exit_code = 124
-            stderr_output = "Execution timed out after 90 minutes."
-            logger.error("Topgrade execution timed out.")
+        os.close(slave_fd)
 
-        stdout_output = "".join(collected_lines)
+        collected_chunks: list[str] = []
+        sent_confirmation = False
+        deadline = time.time() + 5400  # 90 minutes upper bound
+
+        try:
+            while True:
+                if time.time() > deadline:
+                    process.kill()
+                    exit_code = 124
+                    stderr_output = "Execution timed out after 90 minutes."
+                    logger.error("Topgrade execution timed out.")
+                    break
+
+                ready, _, _ = select.select([master_fd], [], [], 0.25)
+                if ready:
+                    try:
+                        chunk = os.read(master_fd, 4096)
+                    except OSError:
+                        break
+                    if not chunk:
+                        break
+                    text_chunk = chunk.decode("utf-8", errors="replace")
+                    sys.stdout.write(text_chunk)
+                    sys.stdout.flush()
+                    collected_chunks.append(text_chunk)
+                    if not sent_confirmation and "Continue?" in "".join(collected_chunks[-4:]):
+                        try:
+                            os.write(master_fd, b"y\n")
+                            sent_confirmation = True
+                        except OSError:
+                            pass
+                elif process.poll() is not None:
+                    break
+
+            if exit_code != 124:
+                exit_code = process.wait(timeout=10)
+        finally:
+            try:
+                os.close(master_fd)
+            except OSError:
+                pass
+
+        stdout_output = "".join(collected_chunks)
     except Exception as exec_err:
         exit_code = 1
         stderr_output = str(exec_err)
