@@ -1,20 +1,45 @@
 [
   {
-    "timestamp": "2026-10-29T08:12:50.070744+00:00",
-    "durationSeconds": 625.53,
-    "exitCode": 1,
-    "status": "ERROR",
+    "timestamp": "2026-12-17T07:00:02.824219+00:00",
+    "durationSeconds": 499.95,
+    "exitCode": 0,
+    "status": "SUCCESS",
     "dryRun": false,
-    "stdoutTail": "emini-cli--0.65.0... (21.5MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/gemini-cli_bottle_manifest--0.65.0... (180.4KB)\nRemoving: /Users/umut/Library/Caches/Homebrew/node--26.12.1_1... (21.3MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/node_bottle_manifest--26.12.1_1... (146.1KB)\nDisable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.\nHide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).\n==> Caveats\nzsh completions have been installed to:\n  /opt/homebrew/share/zsh/site-functions\n==> Upgraded 3 outdated packages\nact         0.2.90    -> 0.2.92\nnode        26.12.1_1 -> 26.13.0\ngemini-cli  0.65.0    -> 0.66.0\n==> 1 Deprecated or disabled package\ngemini-cli (deprecated)\n―― 11:22:51 - Brew - Cask ――\n―― 11:23:13 - Summary ――\nMicrosoft Office: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: FAILED\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: OK\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stdoutTail": "s/umut/Library/Caches/Homebrew/gemini-cli--0.73.0... (21.6MB)\r\nRemoving: /Users/umut/Library/Caches/Homebrew/gemini-cli_bottle_manifest--0.73.0... (42KB)\r\nDisable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.\r\nHide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).\r\n\u001b[32m==>\u001b[0m \u001b[1mCaveats\u001b[0m\r\nzsh completions have been installed to:\r\n  /opt/homebrew/share/zsh/site-functions\r\n\u001b[32m==>\u001b[0m \u001b[1mUpgraded 3 outdated packages\u001b[0m\r\ngh          2.107.0 -> 2.108.0\r\ngemini-cli  0.73.0  -> 0.74.0\r\nrtk         1.3.0   -> 1.4.0\r\n\u001b[32m==>\u001b[0m \u001b[1m1 Deprecated or disabled package\u001b[0m\r\ngemini-cli (deprecated)\r\n\u001b]0;Topgrade - Brew - Cask\u0007―― 10:07:59 - Brew - Cask ――\r\n\u001b]0;Topgrade - Summary\u0007―― 10:08:20 - Summary ――\r\nMicrosoft Office: OK\r\nbun-packages: OK\r\nVisual Studio Code extensions: OK\r\nnpm: OK\r\nyarn: OK\r\npnpm: OK\r\nGitHub CLI Extensions: OK\r\nGitHub CLI Skills: OK\r\nGit Repositories: OK\r\nClaude Code: OK\r\nClaude Code Plugins: OK\r\nOllama: OK\r\nBrew (ARM): OK\r\nBrew Cask (ARM): OK\r\n",
     "stderrTail": ""
   },
   {
-    "timestamp": "2026-10-28T22:06:48.787829+00:00",
-    "durationSeconds": 332.82,
+    "timestamp": "2026-12-16T12:18:48.301420+00:00",
+    "durationSeconds": 494.25,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "librsvg\u001b[39m\u001b[0m\r\n  2.63.4_1 -> 2.63.5 \r\n\u001b[34m==>\u001b[0m \u001b[1mPouring librsvg--2.63.5.arm64_golden_gate.bottle.tar.gz\u001b[0m\r\n🍺  /opt/homebrew/Cellar/librsvg/2.63.5: 21 files, 13.3MB\r\n\u001b[32m==>\u001b[0m \u001b[1mCleanup\u001b[0m\r\nRemoving: /opt/homebrew/Cellar/librsvg/2.63.4_1... (21 files, 13.3MB)\r\nRemoving: /Users/umut/Library/Caches/Homebrew/librsvg--2.63.4_1... (4.9MB)\r\nRemoving: /Users/umut/Library/Caches/Homebrew/librsvg_bottle_manifest--2.63.4_1... (220.3KB)\r\nDisable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.\r\nHide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).\r\nPruned 6 symbolic links from /opt/homebrew\r\n\u001b]0;Topgrade - Brew - Cask\u0007―― 15:26:36 - Brew - Cask ――\r\n\u001b]0;Topgrade - Summary\u0007―― 15:27:00 - Summary ――\r\nMicrosoft Office: OK\r\nbun-packages: OK\r\nVisual Studio Code extensions: OK\r\nnpm: OK\r\nyarn: OK\r\npnpm: OK\r\nGitHub CLI Extensions: OK\r\nGitHub CLI Skills: OK\r\nGit Repositories: OK\r\nClaude Code: OK\r\nClaude Code Plugins: OK\r\nOllama: OK\r\nBrew (ARM): OK\r\nBrew Cask (ARM): OK\r\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-12-16T07:50:32.333891+00:00",
+    "durationSeconds": 1137.42,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "0m\r\n\u001b[34m==>\u001b[0m \u001b[1mPurging files for version 2.1.332 of Cask claude-code\u001b[0m\r\n🍺  claude-code was successfully upgraded!\r\n\u001b[32m==>\u001b[0m \u001b[1mUpgrading \u001b[32munity-hub\u001b[39m\u001b[0m\r\n  4.0.2 -> 4.0.3\r\n\u001b[34m==>\u001b[0m \u001b[1mBacking up App 'Unity Hub.app' to '/opt/homebrew/Caskroom/unity-hub/4.0.2/Unity Hub.app'\u001b[0m\r\n\u001b[34m==>\u001b[0m \u001b[1mRemoving App '/Applications/Unity Hub.app'\u001b[0m\r\n\u001b[34m==>\u001b[0m \u001b[1mMoving App 'Unity Hub.app' to '/Applications/Unity Hub.app'\u001b[0m\r\n\u001b[34m==>\u001b[0m \u001b[1mPurging files for version 4.0.2 of Cask unity-hub\u001b[0m\r\n🍺  unity-hub was successfully upgraded!\r\n\u001b[32m==>\u001b[0m \u001b[1mUpgraded 2 outdated packages\u001b[0m\r\nclaude-code  2.1.332 -> 2.1.345\r\nunity-hub    4.0.2   -> 4.0.3\r\n\u001b]0;Topgrade - Summary\u0007―― 11:09:27 - Summary ――\r\nMicrosoft Office: OK\r\nbun-packages: OK\r\nVisual Studio Code extensions: OK\r\nnpm: OK\r\nyarn: OK\r\npnpm: OK\r\nGitHub CLI Extensions: OK\r\nGitHub CLI Skills: OK\r\nGit Repositories: OK\r\nClaude Code: OK\r\nClaude Code Plugins: IGNORED\r\nOllama: OK\r\nBrew (ARM): OK\r\nBrew Cask (ARM): OK\r\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-10-28T20:00:00Z",
+    "durationSeconds": 12.5,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": true
+  },
+  {
+    "timestamp": "2026-12-16T07:00:03.231878+00:00",
+    "durationSeconds": 1.06,
     "exitCode": 1,
     "status": "ERROR",
     "dryRun": false,
-    "stdoutTail": "589680f... (1,131 files, 11.4MB)\nPruned 6 symbolic links from /opt/homebrew\nRemoving: /opt/homebrew/Library/Homebrew/vendor/portable-ruby/3.4.8... (1,584 files, 35.6MB)\nRemoving: /opt/homebrew/Library/Homebrew/vendor/portable-ruby/4.0.1... (1,641 files, 34.2MB)\nRemoving: /opt/homebrew/Library/Homebrew/vendor/portable-ruby/4.0.2_1... (1,705 files, 34.6MB)\nRemoving: /opt/homebrew/Library/Homebrew/vendor/portable-ruby/4.0.4... (1,707 files, 34.6MB)\nRemoving: /opt/homebrew/Library/Homebrew/vendor/portable-ruby/4.0.5_1... (1,707 files, 34.6MB)\nRemoving: /opt/homebrew/Library/Homebrew/vendor/portable-ruby/4.0.7_1... (1,707 files, 34.6MB)\n==> This operation has freed approximately 696.8MB of disk space.\n―― 01:11:53 - Brew - Cask ――\n―― 01:12:19 - Summary ――\nMicrosoft Office: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: FAILED\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: OK\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stdoutTail": " option ([#1981](https://github.com/topgrade-rs/topgrade/pull/1981))\n\n  `no_retry = true`: use `ask_retry = false`\n\n  `--no-retry`: use `--no-ask-retry`\n\n- expand environment variables in config paths and git repos ([#1806](https://github.com/topgrade-rs/topgrade/pull/1806))\n\n  If your config paths or git repos contained dollar signs (`$`), replace them with escaped dollar signs (`$$`)\n\n- remove deprecated --skip-notify and skip_notify ([#1906](https://github.com/topgrade-rs/topgrade/pull/1906))\n\n  `skip_notify = true`: use `notify_end = \"never\"`\n\n  `--skip-notify`: use `--notify-end never`\n\n- remove --no-self-update in favor of --disable self_update ([#1875](https://github.com/topgrade-rs/topgrade/pull/1875))\n\n  `--no-self-update`: use `--disable self_update`\nSee the full release notes at https://github.com/topgrade-rs/topgrade/releases/tag/v18.0.0\n\nContinue? (Y)es/(N)oError: \n   0: \u001b[91mDevice not configured (os error 6)\u001b[0m\n\nLocation:\n   \u001b[35msrc/breaking_changes.rs\u001b[0m:\u001b[35m67\u001b[0m\n",
     "stderrTail": ""
   },
   {
@@ -32,27 +57,373 @@
     "dryRun": true
   },
   {
-    "timestamp": "2026-10-28T20:00:00Z",
-    "durationSeconds": 12.5,
-    "exitCode": 0,
-    "status": "SUCCESS",
-    "dryRun": true
-  },
-  {
-    "timestamp": "2026-10-28T20:00:00Z",
-    "durationSeconds": 12.5,
-    "exitCode": 0,
-    "status": "SUCCESS",
-    "dryRun": true
-  },
-  {
-    "timestamp": "2026-10-28T19:44:21.973652+00:00",
-    "durationSeconds": 1802.75,
-    "exitCode": 124,
+    "timestamp": "2026-12-15T09:43:17.691229+00:00",
+    "durationSeconds": 18.94,
+    "exitCode": 1,
     "status": "ERROR",
     "dryRun": false,
-    "stdoutTail": "",
-    "stderrTail": "Execution timed out after 30 minutes."
+    "stdoutTail": " option ([#1981](https://github.com/topgrade-rs/topgrade/pull/1981))\n\n  `no_retry = true`: use `ask_retry = false`\n\n  `--no-retry`: use `--no-ask-retry`\n\n- expand environment variables in config paths and git repos ([#1806](https://github.com/topgrade-rs/topgrade/pull/1806))\n\n  If your config paths or git repos contained dollar signs (`$`), replace them with escaped dollar signs (`$$`)\n\n- remove deprecated --skip-notify and skip_notify ([#1906](https://github.com/topgrade-rs/topgrade/pull/1906))\n\n  `skip_notify = true`: use `notify_end = \"never\"`\n\n  `--skip-notify`: use `--notify-end never`\n\n- remove --no-self-update in favor of --disable self_update ([#1875](https://github.com/topgrade-rs/topgrade/pull/1875))\n\n  `--no-self-update`: use `--disable self_update`\nSee the full release notes at https://github.com/topgrade-rs/topgrade/releases/tag/v18.0.0\n\nContinue? (Y)es/(N)oError: \n   0: \u001b[91mDevice not configured (os error 6)\u001b[0m\n\nLocation:\n   \u001b[35msrc/breaking_changes.rs\u001b[0m:\u001b[35m67\u001b[0m\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-12-15T07:00:02.798772+00:00",
+    "durationSeconds": 0.76,
+    "exitCode": 1,
+    "status": "ERROR",
+    "dryRun": false,
+    "stdoutTail": " option ([#1981](https://github.com/topgrade-rs/topgrade/pull/1981))\n\n  `no_retry = true`: use `ask_retry = false`\n\n  `--no-retry`: use `--no-ask-retry`\n\n- expand environment variables in config paths and git repos ([#1806](https://github.com/topgrade-rs/topgrade/pull/1806))\n\n  If your config paths or git repos contained dollar signs (`$`), replace them with escaped dollar signs (`$$`)\n\n- remove deprecated --skip-notify and skip_notify ([#1906](https://github.com/topgrade-rs/topgrade/pull/1906))\n\n  `skip_notify = true`: use `notify_end = \"never\"`\n\n  `--skip-notify`: use `--notify-end never`\n\n- remove --no-self-update in favor of --disable self_update ([#1875](https://github.com/topgrade-rs/topgrade/pull/1875))\n\n  `--no-self-update`: use `--disable self_update`\nSee the full release notes at https://github.com/topgrade-rs/topgrade/releases/tag/v18.0.0\n\nContinue? (Y)es/(N)oError: \n   0: \u001b[91mDevice not configured (os error 6)\u001b[0m\n\nLocation:\n   \u001b[35msrc/breaking_changes.rs\u001b[0m:\u001b[35m67\u001b[0m\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-12-14T07:00:01.542047+00:00",
+    "durationSeconds": 0.99,
+    "exitCode": 1,
+    "status": "ERROR",
+    "dryRun": false,
+    "stdoutTail": " option ([#1981](https://github.com/topgrade-rs/topgrade/pull/1981))\n\n  `no_retry = true`: use `ask_retry = false`\n\n  `--no-retry`: use `--no-ask-retry`\n\n- expand environment variables in config paths and git repos ([#1806](https://github.com/topgrade-rs/topgrade/pull/1806))\n\n  If your config paths or git repos contained dollar signs (`$`), replace them with escaped dollar signs (`$$`)\n\n- remove deprecated --skip-notify and skip_notify ([#1906](https://github.com/topgrade-rs/topgrade/pull/1906))\n\n  `skip_notify = true`: use `notify_end = \"never\"`\n\n  `--skip-notify`: use `--notify-end never`\n\n- remove --no-self-update in favor of --disable self_update ([#1875](https://github.com/topgrade-rs/topgrade/pull/1875))\n\n  `--no-self-update`: use `--disable self_update`\nSee the full release notes at https://github.com/topgrade-rs/topgrade/releases/tag/v18.0.0\n\nContinue? (Y)es/(N)oError: \n   0: \u001b[91mDevice not configured (os error 6)\u001b[0m\n\nLocation:\n   \u001b[35msrc/breaking_changes.rs\u001b[0m:\u001b[35m67\u001b[0m\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-12-13T07:11:40.813195+00:00",
+    "durationSeconds": 1.0,
+    "exitCode": 1,
+    "status": "ERROR",
+    "dryRun": false,
+    "stdoutTail": " option ([#1981](https://github.com/topgrade-rs/topgrade/pull/1981))\n\n  `no_retry = true`: use `ask_retry = false`\n\n  `--no-retry`: use `--no-ask-retry`\n\n- expand environment variables in config paths and git repos ([#1806](https://github.com/topgrade-rs/topgrade/pull/1806))\n\n  If your config paths or git repos contained dollar signs (`$`), replace them with escaped dollar signs (`$$`)\n\n- remove deprecated --skip-notify and skip_notify ([#1906](https://github.com/topgrade-rs/topgrade/pull/1906))\n\n  `skip_notify = true`: use `notify_end = \"never\"`\n\n  `--skip-notify`: use `--notify-end never`\n\n- remove --no-self-update in favor of --disable self_update ([#1875](https://github.com/topgrade-rs/topgrade/pull/1875))\n\n  `--no-self-update`: use `--disable self_update`\nSee the full release notes at https://github.com/topgrade-rs/topgrade/releases/tag/v18.0.0\n\nContinue? (Y)es/(N)oError: \n   0: \u001b[91mDevice not configured (os error 6)\u001b[0m\n\nLocation:\n   \u001b[35msrc/breaking_changes.rs\u001b[0m:\u001b[35m67\u001b[0m\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-12-12T07:00:05.405753+00:00",
+    "durationSeconds": 1.25,
+    "exitCode": 1,
+    "status": "ERROR",
+    "dryRun": false,
+    "stdoutTail": " option ([#1981](https://github.com/topgrade-rs/topgrade/pull/1981))\n\n  `no_retry = true`: use `ask_retry = false`\n\n  `--no-retry`: use `--no-ask-retry`\n\n- expand environment variables in config paths and git repos ([#1806](https://github.com/topgrade-rs/topgrade/pull/1806))\n\n  If your config paths or git repos contained dollar signs (`$`), replace them with escaped dollar signs (`$$`)\n\n- remove deprecated --skip-notify and skip_notify ([#1906](https://github.com/topgrade-rs/topgrade/pull/1906))\n\n  `skip_notify = true`: use `notify_end = \"never\"`\n\n  `--skip-notify`: use `--notify-end never`\n\n- remove --no-self-update in favor of --disable self_update ([#1875](https://github.com/topgrade-rs/topgrade/pull/1875))\n\n  `--no-self-update`: use `--disable self_update`\nSee the full release notes at https://github.com/topgrade-rs/topgrade/releases/tag/v18.0.0\n\nContinue? (Y)es/(N)oError: \n   0: \u001b[91mDevice not configured (os error 6)\u001b[0m\n\nLocation:\n   \u001b[35msrc/breaking_changes.rs\u001b[0m:\u001b[35m67\u001b[0m\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-12-11T21:59:16.415855+00:00",
+    "durationSeconds": 9.39,
+    "exitCode": 1,
+    "status": "ERROR",
+    "dryRun": false,
+    "stdoutTail": " option ([#1981](https://github.com/topgrade-rs/topgrade/pull/1981))\n\n  `no_retry = true`: use `ask_retry = false`\n\n  `--no-retry`: use `--no-ask-retry`\n\n- expand environment variables in config paths and git repos ([#1806](https://github.com/topgrade-rs/topgrade/pull/1806))\n\n  If your config paths or git repos contained dollar signs (`$`), replace them with escaped dollar signs (`$$`)\n\n- remove deprecated --skip-notify and skip_notify ([#1906](https://github.com/topgrade-rs/topgrade/pull/1906))\n\n  `skip_notify = true`: use `notify_end = \"never\"`\n\n  `--skip-notify`: use `--notify-end never`\n\n- remove --no-self-update in favor of --disable self_update ([#1875](https://github.com/topgrade-rs/topgrade/pull/1875))\n\n  `--no-self-update`: use `--disable self_update`\nSee the full release notes at https://github.com/topgrade-rs/topgrade/releases/tag/v18.0.0\n\nContinue? (Y)es/(N)oError: \n   0: \u001b[91mDevice not configured (os error 6)\u001b[0m\n\nLocation:\n   \u001b[35msrc/breaking_changes.rs\u001b[0m:\u001b[35m67\u001b[0m\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-12-11T07:00:06.068108+00:00",
+    "durationSeconds": 1.37,
+    "exitCode": 1,
+    "status": "ERROR",
+    "dryRun": false,
+    "stdoutTail": " option ([#1981](https://github.com/topgrade-rs/topgrade/pull/1981))\n\n  `no_retry = true`: use `ask_retry = false`\n\n  `--no-retry`: use `--no-ask-retry`\n\n- expand environment variables in config paths and git repos ([#1806](https://github.com/topgrade-rs/topgrade/pull/1806))\n\n  If your config paths or git repos contained dollar signs (`$`), replace them with escaped dollar signs (`$$`)\n\n- remove deprecated --skip-notify and skip_notify ([#1906](https://github.com/topgrade-rs/topgrade/pull/1906))\n\n  `skip_notify = true`: use `notify_end = \"never\"`\n\n  `--skip-notify`: use `--notify-end never`\n\n- remove --no-self-update in favor of --disable self_update ([#1875](https://github.com/topgrade-rs/topgrade/pull/1875))\n\n  `--no-self-update`: use `--disable self_update`\nSee the full release notes at https://github.com/topgrade-rs/topgrade/releases/tag/v18.0.0\n\nContinue? (Y)es/(N)oError: \n   0: \u001b[91mDevice not configured (os error 6)\u001b[0m\n\nLocation:\n   \u001b[35msrc/breaking_changes.rs\u001b[0m:\u001b[35m67\u001b[0m\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-12-10T07:00:10.989841+00:00",
+    "durationSeconds": 0.93,
+    "exitCode": 1,
+    "status": "ERROR",
+    "dryRun": false,
+    "stdoutTail": " option ([#1981](https://github.com/topgrade-rs/topgrade/pull/1981))\n\n  `no_retry = true`: use `ask_retry = false`\n\n  `--no-retry`: use `--no-ask-retry`\n\n- expand environment variables in config paths and git repos ([#1806](https://github.com/topgrade-rs/topgrade/pull/1806))\n\n  If your config paths or git repos contained dollar signs (`$`), replace them with escaped dollar signs (`$$`)\n\n- remove deprecated --skip-notify and skip_notify ([#1906](https://github.com/topgrade-rs/topgrade/pull/1906))\n\n  `skip_notify = true`: use `notify_end = \"never\"`\n\n  `--skip-notify`: use `--notify-end never`\n\n- remove --no-self-update in favor of --disable self_update ([#1875](https://github.com/topgrade-rs/topgrade/pull/1875))\n\n  `--no-self-update`: use `--disable self_update`\nSee the full release notes at https://github.com/topgrade-rs/topgrade/releases/tag/v18.0.0\n\nContinue? (Y)es/(N)oError: \n   0: \u001b[91mDevice not configured (os error 6)\u001b[0m\n\nLocation:\n   \u001b[35msrc/breaking_changes.rs\u001b[0m:\u001b[35m67\u001b[0m\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-12-09T07:00:06.083270+00:00",
+    "durationSeconds": 1.03,
+    "exitCode": 1,
+    "status": "ERROR",
+    "dryRun": false,
+    "stdoutTail": " option ([#1981](https://github.com/topgrade-rs/topgrade/pull/1981))\n\n  `no_retry = true`: use `ask_retry = false`\n\n  `--no-retry`: use `--no-ask-retry`\n\n- expand environment variables in config paths and git repos ([#1806](https://github.com/topgrade-rs/topgrade/pull/1806))\n\n  If your config paths or git repos contained dollar signs (`$`), replace them with escaped dollar signs (`$$`)\n\n- remove deprecated --skip-notify and skip_notify ([#1906](https://github.com/topgrade-rs/topgrade/pull/1906))\n\n  `skip_notify = true`: use `notify_end = \"never\"`\n\n  `--skip-notify`: use `--notify-end never`\n\n- remove --no-self-update in favor of --disable self_update ([#1875](https://github.com/topgrade-rs/topgrade/pull/1875))\n\n  `--no-self-update`: use `--disable self_update`\nSee the full release notes at https://github.com/topgrade-rs/topgrade/releases/tag/v18.0.0\n\nContinue? (Y)es/(N)oError: \n   0: \u001b[91mDevice not configured (os error 6)\u001b[0m\n\nLocation:\n   \u001b[35msrc/breaking_changes.rs\u001b[0m:\u001b[35m67\u001b[0m\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-12-08T09:55:02.122641+00:00",
+    "durationSeconds": 6.99,
+    "exitCode": 1,
+    "status": "ERROR",
+    "dryRun": false,
+    "stdoutTail": " option ([#1981](https://github.com/topgrade-rs/topgrade/pull/1981))\n\n  `no_retry = true`: use `ask_retry = false`\n\n  `--no-retry`: use `--no-ask-retry`\n\n- expand environment variables in config paths and git repos ([#1806](https://github.com/topgrade-rs/topgrade/pull/1806))\n\n  If your config paths or git repos contained dollar signs (`$`), replace them with escaped dollar signs (`$$`)\n\n- remove deprecated --skip-notify and skip_notify ([#1906](https://github.com/topgrade-rs/topgrade/pull/1906))\n\n  `skip_notify = true`: use `notify_end = \"never\"`\n\n  `--skip-notify`: use `--notify-end never`\n\n- remove --no-self-update in favor of --disable self_update ([#1875](https://github.com/topgrade-rs/topgrade/pull/1875))\n\n  `--no-self-update`: use `--disable self_update`\nSee the full release notes at https://github.com/topgrade-rs/topgrade/releases/tag/v18.0.0\n\nContinue? (Y)es/(N)oError: \n   0: \u001b[91mDevice not configured (os error 6)\u001b[0m\n\nLocation:\n   \u001b[35msrc/breaking_changes.rs\u001b[0m:\u001b[35m67\u001b[0m\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-12-08T07:00:15.693181+00:00",
+    "durationSeconds": 2.41,
+    "exitCode": 1,
+    "status": "ERROR",
+    "dryRun": false,
+    "stdoutTail": " option ([#1981](https://github.com/topgrade-rs/topgrade/pull/1981))\n\n  `no_retry = true`: use `ask_retry = false`\n\n  `--no-retry`: use `--no-ask-retry`\n\n- expand environment variables in config paths and git repos ([#1806](https://github.com/topgrade-rs/topgrade/pull/1806))\n\n  If your config paths or git repos contained dollar signs (`$`), replace them with escaped dollar signs (`$$`)\n\n- remove deprecated --skip-notify and skip_notify ([#1906](https://github.com/topgrade-rs/topgrade/pull/1906))\n\n  `skip_notify = true`: use `notify_end = \"never\"`\n\n  `--skip-notify`: use `--notify-end never`\n\n- remove --no-self-update in favor of --disable self_update ([#1875](https://github.com/topgrade-rs/topgrade/pull/1875))\n\n  `--no-self-update`: use `--disable self_update`\nSee the full release notes at https://github.com/topgrade-rs/topgrade/releases/tag/v18.0.0\n\nContinue? (Y)es/(N)oError: \n   0: \u001b[91mDevice not configured (os error 6)\u001b[0m\n\nLocation:\n   \u001b[35msrc/breaking_changes.rs\u001b[0m:\u001b[35m67\u001b[0m\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-12-07T07:00:05.394869+00:00",
+    "durationSeconds": 605.78,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "6.11.23... (24.8KB)\nRemoving: /Users/umut/Library/Caches/Homebrew/summarize--0.26.1... (28.1MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/summarize_bottle_manifest--0.26.1... (408.6KB)\nDisable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.\nHide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).\n==> Caveats\nzsh completions have been installed to:\n  /opt/homebrew/share/zsh/site-functions\n==> Upgraded 5 outdated packages\ntopgrade          17.17.0    -> 18.0.0\ncurl-impersonate  2.3.3      -> 2.4.1\nyt-dlp            2026.11.23 -> 2026.12.6\nsummarize         0.26.1     -> 0.27.0\nswiftformat       0.64.7     -> 0.64.8\nPruned 6 symbolic links from /opt/homebrew\n―― 10:09:45 - Brew - Cask ――\n―― 10:10:08 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-12-06T07:01:54.162036+00:00",
+    "durationSeconds": 7733.48,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "node@22/lib\n  export CPPFLAGS=-I/opt/homebrew/opt/node@22/include\n\nThe following node@22 executables are shadowed by linked node commands in /opt/homebrew/bin:\nnode\nRunning these by name will not invoke the version provided by this formula.\nRun `brew link node@22` to switch the active version to this keg.\nDisable this behaviour by setting `HOMEBREW_NO_PATH_SHADOW_CHECK=1`.\nHide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).\n==> Upgraded 5 outdated packages\nsimdjson  5.3.0     -> 5.4.1\nnode@22   22.23.5_2 -> 22.23.5_3\npango     1.58.3    -> 1.59.0\ngogcli    0.48.2    -> 0.48.3\nnode      26.14.0_1 -> 26.14.0_2\n==> 1 Deprecated or disabled package\nnode@22 (deprecated)\n―― 12:10:23 - Brew - Cask ――\n―― 12:10:45 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-12-05T07:12:08.585137+00:00",
+    "durationSeconds": 7404.02,
+    "exitCode": 1,
+    "status": "ERROR",
+    "dryRun": false,
+    "stdoutTail": "go--1.58.2... (901KB)\nRemoving: /Users/umut/Library/Caches/Homebrew/mpg123--1.34.0... (655.5KB)\nRemoving: /Users/umut/Library/Caches/Homebrew/mpg123_bottle_manifest--1.34.0... (3.7KB)\nRemoving: /Users/umut/Library/Caches/Homebrew/pango_bottle_manifest--1.58.2-1... (167.7KB)\nRemoving: /Users/umut/Library/Caches/Homebrew/libffi_bottle_manifest--3.8.2... (3.3KB)\nDisable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.\nHide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).\n==> Upgraded 3 outdated packages\nlibffi  3.8.2  -> 3.8.3\nmpg123  1.34.0 -> 1.34.1\npango   1.58.2 -> 1.58.3\n―― 12:07:02 - Brew - Cask ――\n==> Downloading Homebrew API data\n✔︎ JSON API packages.arm64_golden_gate.jws.json\n―― 12:15:30 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: FAILED\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-12-04T12:01:02.286366+00:00",
+    "durationSeconds": 653.22,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "2026l\u001b[?2026h\u001b[?25l\u001b[1Gpulling manifest ⠴ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[1Gpulling manifest ⠦ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[1Gpulling manifest ⠧ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[1Gpulling manifest ⠇ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[1Gpulling manifest ⠏ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[1Gpulling manifest ⠋ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[1Gpulling manifest \u001b[K\nwriting manifest \u001b[K\nsuccess \u001b[K\u001b[?25h\u001b[?2026l\n―― 15:10:27 - Brew ――\n==> Updating Homebrew...\nUpdated 1 tap (homebrew/cask).\n==> New Casks\nnumara: Notepad calculator\noxideterm: SSH client and terminal emulator\nquiet-md: Markdown editor\nscape: Email client with an AI assistant\nPruned 6 symbolic links from /opt/homebrew\n―― 15:11:25 - Brew - Cask ――\n―― 15:11:53 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-12-04T07:00:02.538395+00:00",
+    "durationSeconds": 2281.98,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "            5.8.4      -> 5.8.5\nca-certificates  2026-11-05 -> 2026-12-03\nnode             26.14.0    -> 26.14.0_1\ngemini-cli       0.71.1     -> 0.72.0\n==> 1 Deprecated or disabled package\ngemini-cli (deprecated)\nRemoving: /Users/umut/Library/Caches/Homebrew/Cask/claude-code--2.1.331... (381.5MB)\n==> This operation has freed approximately 381.5MB of disk space.\n―― 10:33:29 - Brew - Cask ――\n==> Fetching downloads for: claude-code\n✔︎ Cask claude-code (2.1.332)\n==> Upgrading claude-code\n  2.1.331 -> 2.1.332\n==> Unlinking Binary '/opt/homebrew/bin/claude'\n==> Linking Binary 'claude' to '/opt/homebrew/bin/claude'\n==> Purging files for version 2.1.331 of Cask claude-code\n🍺  claude-code was successfully upgraded!\n―― 10:38:02 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-12-03T07:00:00.377472+00:00",
+    "durationSeconds": 1170.33,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "rew/Cellar/openssl@4/4.1.0... (6,869 files, 24.6MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/openssl@4--4.1.0... (11.5MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/openssl@4_bottle_manifest--4.1.0... (19.6KB)\nDisable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.\nHide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).\n==> Upgraded 2 outdated packages\nlibomp     23.1.6 -> 23.1.7\nopenssl@4  4.1.0  -> 4.1.1\nRemoving: /Users/umut/Library/Caches/Homebrew/bootsnap/16fbf132688781e572428f6cbe568a427cf1c5a4d719ca920e5e5034fd406144... (825 files, 7.8MB)\nPruned 6 symbolic links from /opt/homebrew\n==> This operation has freed approximately 7.8MB of disk space.\n―― 10:19:06 - Brew - Cask ――\n―― 10:19:28 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-12-02T07:00:05.952515+00:00",
+    "durationSeconds": 1513.76,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "\n==> Fetching downloads for: 1password-cli and claude-code\n✔︎ Cask 1password-cli (2.43.0)\n✔︎ Cask claude-code (2.1.331)\n==> Upgrading 1password-cli\n  2.42.0 -> 2.43.0\n==> Unlinking Binary '/opt/homebrew/bin/op'\n==> Linking Binary 'op' to '/opt/homebrew/bin/op'\n==> Purging files for version 2.42.0 of Cask 1password-cli\n🍺  1password-cli was successfully upgraded!\n==> Upgrading claude-code\n  2.1.330 -> 2.1.331\n==> Unlinking Binary '/opt/homebrew/bin/claude'\n==> Linking Binary 'claude' to '/opt/homebrew/bin/claude'\n==> Purging files for version 2.1.330 of Cask claude-code\n🍺  claude-code was successfully upgraded!\n==> Upgraded 2 outdated packages\n1password-cli  2.42.0  -> 2.43.0\nclaude-code    2.1.330 -> 2.1.331\n―― 10:25:17 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-12-01T07:00:05.276487+00:00",
+    "durationSeconds": 837.85,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "KB)\nRemoving: /opt/homebrew/lib/python3.14/site-packages/pip/_vendor/rich/__pycache__/themes.cpython-314.pyc... (297B)\nRemoving: /opt/homebrew/lib/python3.14/site-packages/pip/_vendor/rich/__pycache__/traceback.cpython-314.pyc... (42.7KB)\nPruned 0 symbolic links and 36 directories from /opt/homebrew\n==> This operation has freed approximately 355MB of disk space.\n―― 10:08:54 - Brew - Cask ――\n==> Fetching downloads for: claude-code\n✔︎ Cask claude-code (2.1.330)\n==> Upgrading claude-code\n  2.1.326 -> 2.1.330\n==> Unlinking Binary '/opt/homebrew/bin/claude'\n==> Linking Binary 'claude' to '/opt/homebrew/bin/claude'\n==> Purging files for version 2.1.326 of Cask claude-code\n🍺  claude-code was successfully upgraded!\n―― 10:14:00 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-30T07:00:01.072974+00:00",
+    "durationSeconds": 536.35,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": " ▕██████████████████▏  139 B                         \u001b[K\nverifying sha256 digest \u001b[K\nwriting manifest \u001b[K\nremoving unused layers \u001b[K\nsuccess \u001b[K\u001b[?25h\u001b[?2026l\n―― 10:07:37 - Brew ――\n==> Updating Homebrew...\nUpdated 2 taps (homebrew/core and homebrew/cask).\n==> New Formulae\nkanzo: Self-hosted kanban board and MCP server for coding agents\n==> New Casks\nanicraft: 2D animation editor\nfloodtide: Find and install updates for installed applications\ngreycard: Raw photo editor\nlocalsr: Offline image and video upscaler\nmaterialcraft: Node-based procedural material designer\nnextcloud-office: Desktop editors for documents, spreadsheets and presentations\ntexturecraft: 3D texture painting tool\n―― 10:08:28 - Brew - Cask ――\n―― 10:08:54 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-29T07:06:51.670541+00:00",
+    "durationSeconds": 17721.87,
+    "exitCode": 1,
+    "status": "ERROR",
+    "dryRun": false,
+    "stdoutTail": ")\n==> Fetching downloads for: gogcli\n✔︎ Bottle gogcli (0.48.2)\n==> Upgrading gogcli\n  0.48.1 -> 0.48.2 \n==> Pouring gogcli--0.48.2.arm64_golden_gate.bottle.tar.gz\n🍺  /opt/homebrew/Cellar/gogcli/0.48.2: 11 files, 42MB\n==> Cleanup\nRemoving: /opt/homebrew/Cellar/gogcli/0.48.1... (11 files, 42MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/gogcli--0.48.1... (14MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/gogcli_bottle_manifest--0.48.1... (12.7KB)\nDisable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.\nHide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).\n==> Caveats\nzsh completions have been installed to:\n  /opt/homebrew/share/zsh/site-functions\n―― 15:01:49 - Brew - Cask ――\n―― 15:02:11 - Summary ――\nMicrosoft Office: FAILED\nbun-packages: OK\nVisual Studio Code extensions: FAILED\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-28T07:00:00.468904+00:00",
+    "durationSeconds": 2144.68,
+    "exitCode": 1,
+    "status": "ERROR",
+    "dryRun": false,
+    "stdoutTail": "ibrary/Caches/Homebrew/bootsnap/dcd0927aacd895c8d923d77e1bc4533c0eb435095cfae69f090564648a64c555... (823 files, 7.7MB)\nRemoving: /Users/umut/Library/Logs/Homebrew/python@3.14... (64B)\nRemoving: /Users/umut/Library/Logs/Homebrew/python@3.15... (64B)\nRemoving: /Users/umut/Library/Logs/Homebrew/gcc... (64B)\nRemoving: /Users/umut/Library/Logs/Homebrew/openssl@3... (64B)\nRemoving: /Users/umut/Library/Logs/Homebrew/ca-certificates... (64B)\nRemoving: /Users/umut/Library/Logs/Homebrew/openssl@4... (64B)\nRemoving: /Users/umut/Library/Logs/Homebrew/llvm@22... (64B)\nRemoving: /Users/umut/Library/Logs/Homebrew/node... (64B)\n==> This operation has freed approximately 7.7MB of disk space.\n―― 10:35:21 - Brew - Cask ――\n―― 10:35:42 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: FAILED\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-27T07:00:05.386816+00:00",
+    "durationSeconds": 841.84,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "ing: /Users/umut/Library/Caches/Homebrew/himalaya_bottle_manifest--2.2.1... (17.1KB)\nRemoving: /Users/umut/Library/Caches/Homebrew/gemini-cli--0.71.0... (21.5MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/gemini-cli_bottle_manifest--0.71.0... (31.2KB)\nDisable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.\nHide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).\n==> Caveats\nzsh completions have been installed to:\n  /opt/homebrew/share/zsh/site-functions\n==> Upgraded 4 outdated packages\nlibffi      3.8.1  -> 3.8.2\nhimalaya    2.2.1  -> 3.0.0\ntesseract   5.5.4  -> 5.5.5\ngemini-cli  0.71.0 -> 0.71.1\n==> 1 Deprecated or disabled package\ngemini-cli (deprecated)\n―― 10:13:41 - Brew - Cask ――\n―― 10:14:04 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-26T07:00:05.295246+00:00",
+    "durationSeconds": 1546.94,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/gh--2.105.0... (13.9MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/gh_bottle_manifest--2.105.0... (12.6KB)\nRemoving: /Users/umut/Library/Caches/Homebrew/glib--2.90.1... (9.4MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/glib_bottle_manifest--2.90.1-1... (73.1KB)\nDisable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.\nHide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).\n==> Caveats\nzsh completions have been installed to:\n  /opt/homebrew/share/zsh/site-functions\n==> Upgraded 2 outdated packages\ngh    2.105.0 -> 2.106.0\nglib  2.90.1  -> 2.90.2\nPruned 0 symbolic links and 2 directories from /opt/homebrew\n―― 10:25:25 - Brew - Cask ――\n―― 10:25:49 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-25T19:47:13.690650+00:00",
+    "durationSeconds": 1967.64,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "6l\u001b[?2026h\u001b[?25l\u001b[1Gpulling manifest ⠧ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[1Gpulling manifest ⠇ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[1Gpulling manifest ⠏ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[1Gpulling manifest ⠋ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[1Gpulling manifest ⠙ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[1Gpulling manifest ⠹ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[1Gpulling manifest \u001b[K\nwriting manifest ⠋ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gpulling manifest \u001b[K\nwriting manifest \u001b[K\nsuccess \u001b[K\u001b[?25h\u001b[?2026l\n―― 23:14:05 - Brew ――\n==> Updating Homebrew...\nUpdated 2 taps (yakitrak/yakitrak and homebrew/cask).\n==> New Casks\nanomaly-spaceman: Tiling window manager\nPruned 6 symbolic links from /opt/homebrew\n―― 23:18:52 - Brew - Cask ――\n―― 23:19:58 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-25T07:00:05.407642+00:00",
+    "durationSeconds": 1358.93,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "✔︎ Cask claude-code (2.1.326)\n==> Upgrading claude-code\n  2.1.325 -> 2.1.326\n==> Unlinking Binary '/opt/homebrew/bin/claude'\n==> Linking Binary 'claude' to '/opt/homebrew/bin/claude'\n==> Purging files for version 2.1.325 of Cask claude-code\n🍺  claude-code was successfully upgraded!\n==> Upgrading unity-hub\n  4.0.1 -> 4.0.2\n==> Backing up App 'Unity Hub.app' to '/opt/homebrew/Caskroom/unity-hub/4.0.1/Unity Hub.app'\n==> Removing App '/Applications/Unity Hub.app'\n==> Moving App 'Unity Hub.app' to '/Applications/Unity Hub.app'\n==> Purging files for version 4.0.1 of Cask unity-hub\n🍺  unity-hub was successfully upgraded!\n==> Upgraded 2 outdated packages\nclaude-code  2.1.325 -> 2.1.326\nunity-hub    4.0.1   -> 4.0.2\n―― 10:22:41 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-24T07:00:05.408012+00:00",
+    "durationSeconds": 2814.3,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "_2 -> 26.13.1_3\n==> 1 Deprecated or disabled package\nnode@22 (deprecated)\nRemoving: /Users/umut/Library/Caches/Homebrew/Cask/claude-code--2.1.323... (344.4MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/bootsnap/c4d9382fcb357aae1a4eda5881cb1fde7bb80e01f5686af3d45be6c769ee5e33... (815 files, 7.6MB)\n==> This operation has freed approximately 352MB of disk space.\n―― 10:21:26 - Brew - Cask ――\n==> Fetching downloads for: claude-code\n✔︎ Cask claude-code (2.1.325)\n==> Upgrading claude-code\n  2.1.323 -> 2.1.325\n==> Unlinking Binary '/opt/homebrew/bin/claude'\n==> Linking Binary 'claude' to '/opt/homebrew/bin/claude'\n==> Purging files for version 2.1.323 of Cask claude-code\n🍺  claude-code was successfully upgraded!\n―― 10:46:57 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-23T07:00:05.277048+00:00",
+    "durationSeconds": 1719.35,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "ulling e103573196b6: 100% ▕██████████████████▏  139 B                         \u001b[K\nverifying sha256 digest \u001b[K\nwriting manifest \u001b[K\nremoving unused layers \u001b[K\nsuccess \u001b[K\u001b[?25h\u001b[?2026l\n―― 10:26:29 - Brew ――\n==> Updating Homebrew...\nUpdated 1 tap (homebrew/core).\n==> New Formulae\nade: Graph construction, manipulation, and processing framework\ndezoomify-cli: Download zoomable images from museum websites, image galleries, and map viewers\ngtk4-layer-shell: GTK4 library to create desktop components using the Layer Shell Wayland protocol\nnextpnr-himbaechel: Portable FPGA place and route tool for Gowin FPGAs\noscar64: C/C++ cross-compiler, assembler, and runtime for Commodore 64 and 6502\n―― 10:28:14 - Brew - Cask ――\n―― 10:28:42 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-22T07:00:02.643185+00:00",
+    "durationSeconds": 6593.13,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "p\nRemoving: /opt/homebrew/Cellar/certifi/2026.10.23... (70 files, 26.1KB)\nRemoving: /Users/umut/Library/Caches/Homebrew/certifi--2026.10.23... (7.2KB)\nRemoving: /Users/umut/Library/Caches/Homebrew/certifi_bottle_manifest--2026.10.23... (12.6KB)\nDisable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.\nHide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).\nRemoving: /Users/umut/Library/Logs/Homebrew/gdk-pixbuf... (64B)\nRemoving: /Users/umut/Library/Logs/Homebrew/glib... (64B)\nRemoving: /Users/umut/Library/Logs/Homebrew/fontconfig... (64B)\nRemoving: /Users/umut/Library/Logs/Homebrew/librsvg... (64B)\n==> This operation has freed approximately 256B of disk space.\n―― 11:49:31 - Brew - Cask ――\n―― 11:49:53 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-21T07:07:02.901599+00:00",
+    "durationSeconds": 1186.12,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "  -> 0.1.5\nharfbuzz    15.1.0  -> 15.2.0\ngemini-cli  0.69.0  -> 0.70.0\n==> 1 Deprecated or disabled package\ngemini-cli (deprecated)\nRemoving: /Users/umut/Library/Caches/Homebrew/Cask/claude-code--2.1.311... (276.2MB)\n==> This operation has freed approximately 276.2MB of disk space.\n―― 10:23:56 - Brew - Cask ――\n==> Downloading Homebrew API data\n✔︎ JSON API packages.arm64_golden_gate.jws.json\n==> Fetching downloads for: claude-code\n✔︎ Cask claude-code (2.1.323)\n==> Upgrading claude-code\n  2.1.311 -> 2.1.323\n==> Unlinking Binary '/opt/homebrew/bin/claude'\n==> Linking Binary 'claude' to '/opt/homebrew/bin/claude'\n==> Purging files for version 2.1.311 of Cask claude-code\n🍺  claude-code was successfully upgraded!\n―― 10:26:46 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-20T07:00:05.366293+00:00",
+    "durationSeconds": 861.86,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "Users/umut/Library/Caches/Homebrew/ada-url_bottle_manifest--4.0.0_2... (29.6KB)\nRemoving: /Users/umut/Library/Caches/Homebrew/gemini-cli--0.68.0... (21.6MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/gemini-cli_bottle_manifest--0.68.0... (181.3KB)\nDisable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.\nHide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).\n==> Caveats\nzsh completions have been installed to:\n  /opt/homebrew/share/zsh/site-functions\n==> Upgraded 4 outdated packages\nbun         1.4.4_1 -> 1.4.5\nada-url     4.0.0_2 -> 4.1.1\ngemini-cli  0.68.0  -> 0.69.0\nrtk         1.2.0   -> 1.2.1\n==> 1 Deprecated or disabled package\ngemini-cli (deprecated)\n―― 10:13:53 - Brew - Cask ――\n―― 10:14:24 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-19T07:00:05.791781+00:00",
+    "durationSeconds": 1717.92,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "> Cleanup\nRemoving: /opt/homebrew/Cellar/fontconfig/2.18.3... (102 files, 1.9MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/fontconfig--2.18.3... (451.6KB)\nRemoving: /Users/umut/Library/Caches/Homebrew/fontconfig_bottle_manifest--2.18.3... (56.3KB)\nDisable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.\nHide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).\nRemoving: /Users/umut/Library/Caches/Homebrew/bootsnap/7ec648e90b42df54aec63cc2646340a0d017b16f3fbe4965e82263be1c6a2145... (1,151 files, 11.8MB)\nRemoving: /opt/homebrew/Library/Homebrew/vendor/portable-ruby/4.0.9... (1,707 files, 34.6MB)\n==> This operation has freed approximately 46.5MB of disk space.\n―― 10:28:06 - Brew - Cask ――\n―― 10:28:41 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-18T07:00:05.390631+00:00",
+    "durationSeconds": 672.15,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "ry/Caches/Homebrew/summarize--0.26.0... (28.1MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/summarize_bottle_manifest--0.26.0... (403.3KB)\nDisable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.\nHide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).\n==> Caveats\nzsh completions have been installed to:\n  /opt/homebrew/share/zsh/site-functions\n==> Upgraded 4 outdated packages\nlibomp     23.1.5  -> 23.1.6\ngh         2.104.0 -> 2.105.0\ndav1d      1.5.4   -> 1.5.5\nsummarize  0.26.0  -> 0.26.1\nRemoving: /Users/umut/Library/Caches/Homebrew/portable-ruby-4.0.9.arm64_big_sur.bottle.tar.gz... (12.7MB)\n==> This operation has freed approximately 12.7MB of disk space.\n―― 10:10:51 - Brew - Cask ――\n―― 10:11:14 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-17T07:00:05.610772+00:00",
+    "durationSeconds": 635.34,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "nity-hub--4.0.0.dmg... (39.6MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/bootsnap/89f781a0ea23972223330841c935ca1b70aa64c7cb99a88bd9470243f7859e10... (1,142 files, 11.7MB)\nPruned 6 symbolic links from /opt/homebrew\n==> This operation has freed approximately 51.3MB of disk space.\n―― 10:09:49 - Brew - Cask ――\n==> Fetching downloads for: unity-hub\n✔︎ Cask unity-hub (4.0.1)\n==> Upgrading unity-hub\n  4.0.0 -> 4.0.1\n==> Backing up App 'Unity Hub.app' to '/opt/homebrew/Caskroom/unity-hub/4.0.0/Unity Hub.app'\n==> Removing App '/Applications/Unity Hub.app'\n==> Moving App 'Unity Hub.app' to '/Applications/Unity Hub.app'\n==> Purging files for version 4.0.0 of Cask unity-hub\n🍺  unity-hub was successfully upgraded!\n―― 10:10:38 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-16T07:07:19.584033+00:00",
+    "durationSeconds": 15661.09,
+    "exitCode": 1,
+    "status": "ERROR",
+    "dryRun": false,
+    "stdoutTail": "owed by linked node commands in /opt/homebrew/bin:\nnode\nRunning these by name will not invoke the version provided by this formula.\nRun `brew link node@22` to switch the active version to this keg.\nDisable this behaviour by setting `HOMEBREW_NO_PATH_SHADOW_CHECK=1`.\nHide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).\n==> Upgraded 6 outdated packages\nsimdjson  5.1.1   -> 5.2.0\nnode@22   22.23.5 -> 22.23.5_1\nsimdutf   9.3.3   -> 9.4.0\nmerve     1.2.2_4 -> 1.2.2_5\nada-url   4.0.0_1 -> 4.0.0_2\nnode      26.13.1 -> 26.13.1_2\n==> 1 Deprecated or disabled package\nnode@22 (deprecated)\n―― 14:27:44 - Brew - Cask ――\n==> Downloading Homebrew API data\n✔︎ JSON API packages.arm64_golden_gate.jws.json\n―― 14:28:18 - Summary ――\nMicrosoft Office: FAILED\nbun-packages: OK\nVisual Studio Code extensions: FAILED\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-15T07:13:53.184408+00:00",
+    "durationSeconds": 3122.57,
+    "exitCode": 1,
+    "status": "ERROR",
+    "dryRun": false,
+    "stdoutTail": "KB)\nRemoving: /Users/umut/Library/Caches/Homebrew/libffi_bottle_manifest--3.8.0... (16.9KB)\nRemoving: /Users/umut/Library/Caches/Homebrew/swiftformat--0.64.6... (1.9MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/librsvg--2.63.4... (4.9MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/swiftformat_bottle_manifest--0.64.6... (13.9KB)\nRemoving: /Users/umut/Library/Caches/Homebrew/librsvg_bottle_manifest--2.63.4... (219.4KB)\nDisable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.\nHide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).\n==> Upgraded 3 outdated packages\nlibffi       3.8.0  -> 3.8.1\nlibrsvg      2.63.4 -> 2.63.4_1\nswiftformat  0.64.6 -> 0.64.7\n―― 11:05:28 - Brew - Cask ――\n―― 11:05:53 - Summary ――\nMicrosoft Office: FAILED\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-14T07:00:02.132110+00:00",
+    "durationSeconds": 600.88,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "able this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.\nHide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).\nRemoving: /Users/umut/Library/Caches/Homebrew/Cask/unity-hub--3.22.6.dmg... (166.1MB)\n==> This operation has freed approximately 166.1MB of disk space.\n―― 10:09:14 - Brew - Cask ――\n==> Fetching downloads for: unity-hub\n✔︎ Cask unity-hub (4.0.0)\n==> Upgrading unity-hub\n  3.22.6 -> 4.0.0\n==> Backing up App 'Unity Hub.app' to '/opt/homebrew/Caskroom/unity-hub/3.22.6/Unity Hub.app'\n==> Removing App '/Applications/Unity Hub.app'\n==> Moving App 'Unity Hub.app' to '/Applications/Unity Hub.app'\n==> Purging files for version 3.22.6 of Cask unity-hub\n🍺  unity-hub was successfully upgraded!\n―― 10:10:00 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-13T07:00:05.325937+00:00",
+    "durationSeconds": 629.05,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "ng: /Users/umut/Library/Caches/Homebrew/little-cms2--2.19.1... (432.7KB)\nRemoving: /Users/umut/Library/Caches/Homebrew/little-cms2_bottle_manifest--2.19.1-1... (67.1KB)\nRemoving: /Users/umut/Library/Caches/Homebrew/gh--2.103.3... (13.8MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/gh_bottle_manifest--2.103.3... (12.6KB)\nDisable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.\nHide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).\n==> Caveats\nzsh completions have been installed to:\n  /opt/homebrew/share/zsh/site-functions\n==> Upgraded 2 outdated packages\nlittle-cms2  2.19.1  -> 2.20\ngh           2.103.3 -> 2.104.0\nPruned 6 symbolic links from /opt/homebrew\n―― 10:10:06 - Brew - Cask ――\n―― 10:10:31 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-12T07:00:05.899472+00:00",
+    "durationSeconds": 573.58,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "e `git-gui` formula.\nSubversion interoperability (git-svn) is now in the `git-svn` formula.\n==> Upgraded 4 outdated packages\nnode@22     22.23.4_2 -> 22.23.5\nnode        26.13.0_2 -> 26.13.1\ngemini-cli  0.67.0    -> 0.68.0\ngit         2.56.0_2  -> 2.56.1\n==> 2 Deprecated or disabled packages\nnode@22 (deprecated)\ngemini-cli (deprecated)\n==> Autoremoving 4 unneeded formulae:\ncurl\nlibngtcp2\nlibpsl\nlibssh2\nUninstalling /opt/homebrew/Cellar/curl/8.23.0... (558 files, 5MB)\nUninstalling /opt/homebrew/Cellar/libpsl/0.23.3... (18 files, 286.5KB)\nUninstalling /opt/homebrew/Cellar/libssh2/1.11.1_7... (201 files, 1.3MB)\nUninstalling /opt/homebrew/Cellar/libngtcp2/1.26.0... (21 files, 1.5MB)\n―― 10:09:11 - Brew - Cask ――\n―― 10:09:37 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-11T07:00:05.518627+00:00",
+    "durationSeconds": 802.84,
+    "exitCode": 0,
+    "status": "SUCCESS",
+    "dryRun": false,
+    "stdoutTail": "\u001b[K\npulling fa6710a93d78: 100% ▕██████████████████▏ 7.2 KB                         \u001b[K\npulling f60356777647: 100% ▕██████████████████▏  11 KB                         \u001b[K\npulling d8ba2f9a17b3: 100% ▕██████████████████▏   18 B                         \u001b[K\npulling e103573196b6: 100% ▕██████████████████▏  139 B                         \u001b[K\nverifying sha256 digest \u001b[K\nwriting manifest \u001b[K\nremoving unused layers \u001b[K\nsuccess \u001b[K\u001b[?25h\u001b[?2026l\n―― 10:11:38 - Brew ――\n==> Updating Homebrew...\nUpdated 2 taps (homebrew/core and homebrew/cask).\n==> New Formulae\ndotnet@10: .NET Core\n==> New Casks\nblick: Video editor\nrustgis: GIS platform\nwiso-steuer-2027: Tax declaration for the fiscal year 2026\n―― 10:13:01 - Brew - Cask ――\n―― 10:13:25 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
+  },
+  {
+    "timestamp": "2026-11-10T23:12:12.762993+00:00",
+    "durationSeconds": 1753.86,
+    "exitCode": 1,
+    "status": "ERROR",
+    "dryRun": false,
+    "stdoutTail": ": 28 files, 835.7KB\n==> Cleanup\nRemoving: /opt/homebrew/Cellar/lz4/1.11.0... (28 files, 832.9KB)\nRemoving: /Users/umut/Library/Caches/Homebrew/lz4--1.11.0... (306.9KB)\nRemoving: /Users/umut/Library/Caches/Homebrew/lz4_bottle_manifest--1.11.0... (13.1KB)\nRemoving: /opt/homebrew/Cellar/go/1.27.3... (15,595 files, 240MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/go--1.27.3... (67.7MB)\nRemoving: /Users/umut/Library/Caches/Homebrew/go_bottle_manifest--1.27.3... (12.8KB)\nDisable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.\nHide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).\n==> Upgraded 2 outdated packages\ngo   1.27.3 -> 1.27.4\nlz4  1.11.0 -> 1.11.1\n―― 02:40:34 - Brew - Cask ――\n―― 02:41:24 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: FAILED\nyarn: OK\npnpm: OK\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: IGNORED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
   },
   {
     "timestamp": "2026-10-28T20:00:00Z",
@@ -62,17 +433,12 @@
     "dryRun": true
   },
   {
-    "timestamp": "2026-10-28T20:00:00Z",
-    "durationSeconds": 12.5,
-    "exitCode": 0,
-    "status": "SUCCESS",
-    "dryRun": true
-  },
-  {
-    "timestamp": "2026-10-28T20:00:00Z",
-    "durationSeconds": 12.5,
-    "exitCode": 0,
-    "status": "SUCCESS",
-    "dryRun": true
+    "timestamp": "2026-11-10T07:30:10.545243+00:00",
+    "durationSeconds": 1127.39,
+    "exitCode": 1,
+    "status": "ERROR",
+    "dryRun": false,
+    "stdoutTail": "ving unused layers ⠋ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[A\u001b[A\u001b[A\u001b[A\u001b[A\u001b[A\u001b[A\u001b[1Gpulling manifest \u001b[K\npulling 8ecb5d4ad617: 100% ▕██████████████████▏  13 GB                         \u001b[K\npulling fa6710a93d78: 100% ▕██████████████████▏ 7.2 KB                         \u001b[K\npulling f60356777647: 100% ▕██████████████████▏  11 KB                         \u001b[K\npulling d8ba2f9a17b3: 100% ▕██████████████████▏   18 B                         \u001b[K\npulling e103573196b6: 100% ▕██████████████████▏  139 B                         \u001b[K\nverifying sha256 digest \u001b[K\nwriting manifest \u001b[K\nremoving unused layers \u001b[K\nsuccess \u001b[K\u001b[?25h\u001b[?2026l\n―― 10:44:51 - Brew ――\n==> Updating Homebrew...\nAlready up-to-date.\n―― 10:47:07 - Brew - Cask ――\n―― 10:48:55 - Summary ――\nMicrosoft Office: OK\nbun-packages: OK\nVisual Studio Code extensions: OK\nnpm: OK\nyarn: OK\npnpm: FAILED\nGitHub CLI Extensions: OK\nGitHub CLI Skills: OK\nGit Repositories: OK\nClaude Code: OK\nClaude Code Plugins: FAILED\nOllama: OK\nBrew (ARM): OK\nBrew Cask (ARM): OK\n",
+    "stderrTail": ""
   }
 ]
